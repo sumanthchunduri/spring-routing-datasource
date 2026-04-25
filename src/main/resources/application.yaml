@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: DataRouting
+  datasource:
+    jdbc-url: jdbc:postgresql://localhost:5444/events
+    username: postgres
+    password:
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 2000
+      idle-timeout: 300000
+      max-lifetime: 1200000
+      # Critical: reset search_path when connection returns to pool
+      connection-init-sql: SET search_path = public
